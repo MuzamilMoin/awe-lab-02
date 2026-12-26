@@ -1,0 +1,11 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #222; }
+main { max-width: 520px; margin: 40px auto; padding: 24px; background: #fff; border-radius: 8px; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15); }
+h1 { margin-top: 0; color: #12355b; }
+form { display: flex; gap: 8px; }
+input { flex: 1; padding: 10px; border: 1px solid #aab8c8; border-radius: 4px; font: inherit; }
+button { padding: 10px 16px; border: 0; border-radius: 4px; background: #12355b; color: #fff; cursor: pointer; }
+ul { padding: 0; list-style: none; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e3e8ee; }
+li.done span { text-decoration: line-through; color: #777; }
+li span { cursor: pointer; }
+#message { min-height: 20px; color: #b3261e; }

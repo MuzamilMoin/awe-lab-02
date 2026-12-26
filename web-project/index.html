@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Study Planner</h1>
+    <p>Write down what you have to study today.</p>
+    <form id="task-form">
+      <input id="task-input" placeholder="For example: revise React state" aria-label="New task">
+      <button type="submit">Add</button>
+    </form>
+    <p id="message" role="status"></p>
+    <ul id="task-list"></ul>
+    <p id="summary"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
